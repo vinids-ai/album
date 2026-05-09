@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+.d {
+    height: 560px;
+    width: 95%;
+    margin-left: 2.5%;
+    background-image: url(../euemae/foto7.jpeg);
+    background-size: 100% 560px;
+    background-repeat: no-repeat;
+}
+p {
+    text-align: center;
+}
+img {
+    animation: imagem 0.7s infinite;
+}
+.botao {
+    height: 50px;
+    width: 45%;
+    margin-left: 27.5%;
+    background-color: bisque;
+    color: red;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 6px;
+    border: 1px solid rgb(195, 175, 151);
+}
+
+
+@keyframes imagem {
+    0% {
+    }
+    100% {
+        transform: scale(1.2);
+    }
+}

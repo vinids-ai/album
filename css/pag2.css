@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(253, 111, 111);
+}
+header {
+    height: 50px;
+    color: red;
+    background-color: wheat;
+    font-size: 1.6rem;
+    font-weight: 900;
+    text-align: center;
+}
+.foto1 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto1.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto2 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto3.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto3 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto2.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto4 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto5.1.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto5 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto5.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto6 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto6.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+}
+.foto7 {
+    margin-top: 10px;
+    margin-left: 12.5%;
+    height: 250px;
+    width: 75%;
+    background-size: 100% 250px;
+    background-color: red;
+    background-image: url(../euemae/foto7.jpeg);
+    border: 2px solid rgb(119, 36, 36) ;
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px rgb(47, 28, 28);
+    transition: transform 0.3s ease;
+}
+.foto1:hover {
+    transform: scale(1.1); /* Um aumento de 1.1 costuma ser melhor que 1.2 para não cobrir muito o resto */
+    z-index: 10; /* Faz a foto que cresce ficar na frente das outras */
+    cursor: pointer;
+}

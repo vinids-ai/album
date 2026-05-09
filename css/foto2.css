@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+div {
+    height: 560px;
+    width: 95%;
+    margin-left: 2.5%;
+    background-image: url(../euemae/foto3.jpeg);
+    background-size: 100% 560px;
+    background-repeat: no-repeat;
+}
+p {
+    text-align: center;
+}
+img {
+    animation: imagem 0.7s infinite;
+}
+
+
+@keyframes imagem {
+    0% {
+    }
+    100% {
+        transform: scale(1.2);
+    }
+}
